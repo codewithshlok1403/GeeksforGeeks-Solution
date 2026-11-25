@@ -149,7 +149,7 @@ I'm using this repository to improve my logical thinking, understand different p
 
 </div>
 
-The focus is on understanding the approach, analyzing its efficiency and learning how to solve similar problems independently.
+The focus is on understanding the approach,  analyzing its efficiency and learning how to solve similar problems independently.
 
 ---
 
