@@ -38,7 +38,7 @@ I'm using this repository to improve my logical thinking, understand different p
 - ⚡ Optimized solutions whenever possible.
 - 📚 Topic-wise problem organization.
 - 🔍 Time and Space Complexity analysis.
-- 🔄 Regularly updated coding practice.
+- 🔄 Regularly updated coding practice
 
 > 💡 **My goal is to understand the logic behind every problem rather than simply memorize its solution.**
 
