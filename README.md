@@ -33,7 +33,7 @@ I'm using this repository to improve my logical thinking, understand different p
 
 ### ✨ What You'll Find Here
 
-- ☕ Java solutions to GeeksforGeeks problems
+- ☕ Java solutions to GeeksforGeeks problems.
 - 🧩 Different approaches to DSA problems.
 - ⚡ Optimized solutions whenever possible.
 - 📚 Topic-wise problem organization.
