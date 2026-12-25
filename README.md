@@ -31,7 +31,7 @@ This repository contains my **GeeksforGeeks (GFG) solutions written in Java**, c
 
 I'm using this repository to improve my logical thinking, understand different problem-solving approaches and learn how to write clean, efficient and optimized code.
 
-### ✨ What You'll Find Here
+### ✨ What You'll Find Here.
 
 - ☕ Java solutions to GeeksforGeeks problems.
 - 🧩 Different approaches to DSA problems.
