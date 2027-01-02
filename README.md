@@ -29,7 +29,7 @@
 
 This repository contains my **GeeksforGeeks (GFG) solutions written in Java**, created as part of my journey to strengthen Data Structures & Algorithms through consistent practice.
 
-I'm using this repository to improve my logical thinking, understand different problem-solving approaches and learn how to write clean, efficient and optimized code.
+I'm using this repository to improve my logical thinking, understand different problem-solving approaches and learn how to write clean, efficient and optimized code
 
 ### ✨ What You'll Find Here.
 
